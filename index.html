@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buscador de turismo accesible para personas con discapacidad y cuidadores.">
+    <title>AZLAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+        <h1>AZLAN | Explora Sin Barreras</h1>
+        <p>El mundo al alcance de todos</p>
+        <nav aria-label="Menú principal">
+            <a href="index.html">Buscador</a>
+            <a href="sobre.html">Sobre el Proyecto</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+<main id="buscador">
+        <section aria-labelledby="titulo-buscador">
+            <h2 id="titulo-buscador">Un lugar ideal para viajar</h2>
+            <p>Clasificamos hoteles y restaurantes que se adaptan a tus necesidades.</p>
+
+<form id="formulario-busqueda">
+                <div class="campo">
+                    <label for="ciudad">Ciudad:</label>
+                    <input type="text" id="ciudad" placeholder="Guadalajara, CDMX..." required>
+                </div>
+
+                    <div class="campo">
+        <label for="categoria">Categoría:</label>
+        <select id="categoria">
+            <option value="todos" selected>Todos (Hoteles y Rest.)</option>
+            <option value="hotel">Solo Hoteles</option>
+            <option value="restaurante">Solo Restaurantes</option>
+        </select>
+    </div>
+
+    <div class="campo">
+                    <label for="discapacidad">Tipo de accesibilidad:</label>
+                    
+  <select id="discapacidad" required>
+    <option value="" disabled selected>Selecciona una opción</option>
+    <option value="todas">Todas las accesibilidades</option>
+    <option value="motriz">Discapacidad Motriz</option>
+    <option value="visual">Discapacidad Visual</option>
+    <option value="auditiva">Discapacidad Auditiva</option>
+</select>
+                    
+                    </div>
+
+<button type="button" id="btn-buscar">Buscar opciones</button>
+            </form>
+        <div id="mensaje-error" class="mensaje-error" role="alert"></div>
+        </section>
+
+        <section id="resultados" aria-live="polite">
+            <h3>Lugares destacados</h3>
+
+            <div id="lista-lugares" class="grid-resultados">
+                <p class="mensaje-inicial">Realiza una búsqueda para ver resultados...</p>
+            </div>
+        </section>
+
+            <script src="script.js"></script>
+</body>
+</html>
