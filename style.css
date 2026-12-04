@@ -437,7 +437,7 @@ article em {
 
 /* Ajuste para el logo */
 .logo-principal {
-    height: 75px; /* Ajusta este tamaño según tu logo. 50px suele quedar bien al lado de un h1 */
+    height: 85px; /* Ajusta este tamaño según tu logo. 50px suele quedar bien al lado de un h1 */
     width: auto;
 }
 
@@ -451,6 +451,6 @@ article em {
         gap: 5px;
     }
     .logo-principal {
-        height: 75px; /* En celular a veces se ve mejor un poquito más grande */
+        height: 95px; /* En celular a veces se ve mejor un poquito más grande */
     }
 }
