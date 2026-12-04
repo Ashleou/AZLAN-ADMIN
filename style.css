@@ -426,4 +426,32 @@ article em {
         margin-top: 1rem;
     }
 }
+/* Contenedor del logo y el título */
+.marca-azlan {
+    display: flex;
+    align-items: center; /* Los alinea verticalmente al centro */
+    justify-content: center; /* Los centra horizontalmente */
+    gap: 15px; /* Espacio entre el logo y el texto */
+    margin-bottom: 0.2rem;
+}
 
+/* Ajuste para el logo */
+.logo-principal {
+    height: 50px; /* Ajusta este tamaño según tu logo. 50px suele quedar bien al lado de un h1 */
+    width: auto;
+}
+
+/* Opcional: Asegurarnos de que el h1 no tenga márgenes extraños al estar en flex */
+.marca-azlan h1 {
+    margin-bottom: 0;
+    margin-top: 0;
+}
+@media (max-width: 600px) {
+    .marca-azlan {
+        flex-direction: column; /* Pone el logo arriba y el texto abajo */
+        gap: 5px;
+    }
+    .logo-principal {
+        height: 60px; /* En celular a veces se ve mejor un poquito más grande */
+    }
+}
