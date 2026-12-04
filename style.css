@@ -237,7 +237,6 @@ article em {
     font-size: 0.9rem;
     color: var(--texto-secundario);
     padding-top: 1rem;
-    border-top: 1px dashed var(--borde);
 }
 
 /* =========================================
@@ -265,10 +264,10 @@ article em {
 
 .contacto-ficha {
     display: flex;
-    gap: 0.5rem; /* Separación entre los dos botones */
+    gap: 0.5rem; 
     margin-top: 1rem;
     padding-top: 1rem;
-    border-top: 1px dashed #e2e8f0; /* Tu línea punteada */
+    border-top: 1px dashed #e2e8f0;
 }
 
 .btn-contacto {
